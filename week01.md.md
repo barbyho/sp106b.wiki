@@ -4,4 +4,7 @@
 *孰悉Github的使用環境  
 *講解課程方式  
   
-電子書網址:[語言處理技術](https://www.slideshare.net/ccckmit/ss-15898210)
+電子書網址:[語言處理技術](https://www.slideshare.net/ccckmit/ss-15898210)  
+
+  
+`gcc 檔案名稱 -o`

@@ -7,4 +7,5 @@
 電子書網址:[語言處理技術](https://www.slideshare.net/ccckmit/ss-15898210)  
 
   
-`gcc 檔案名稱 -o`
+`gcc 檔案名稱 -o`  
+Go語言
